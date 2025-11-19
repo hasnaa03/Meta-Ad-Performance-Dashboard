@@ -137,4 +137,5 @@ Users can adjust insights dynamically using:
 
 ## 📷 Dashboard Preview
 
+https://github.com/hasnaa03/Meta-Ad-Performance-Dashboard/blob/main/Facebook%20Ad%20dashboard.png
 
